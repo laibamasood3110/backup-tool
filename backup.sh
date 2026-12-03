@@ -1,3 +1,4 @@
+#backup.sh - copies a folder into a dated backup
 if [ $# -ne 2 ];then 
 	echo "Usage: ./backup.sh SOURCE DESTINATION"
 	exit 1
